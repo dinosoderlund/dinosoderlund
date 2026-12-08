@@ -18,5 +18,7 @@ I build end-to-end data pipelines, from database to cloud to dashboard.
 `Python` `SQL` `Snowflake` `dbt` `Azure Data Factory` `SQL Server` `Docker` `GitHub Actions` `FastAPI` `Streamlit` `Airflow` `Spark` `AWS` `Linux`
 
 📜 **Certified:** Azure Data Fundamentals (DP-900) · SnowPro Associate: Platform
+
 🤖 **Learning:** MLOps · Orchestration with Airflow · DevOps on AWS
+
 🗣️ **Languages:** Swedish, English
